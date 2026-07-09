@@ -19,9 +19,6 @@ void check()
 	ifstream if2;
 	if2.open("Flag.txt");
 
-/*	ifstream if3;
-	if3.open("Ref.txt");
-*/
 	ifstream if4;
 	if4.open("Cigar.txt");
 
@@ -119,7 +116,6 @@ void check()
 					string cig, num, alpha;
 
 					read=read+1;
-					cout<<read<<endl;
 
 					if(Flag[j]=="0" || Flag[j]=="2048")
 					{
@@ -153,7 +149,7 @@ void check()
 								pos5=std::stoi(num);
 								count=0;
 								num="";
-								cout<<"5pos:"<<pos5<<" ";
+								//cout<<"5pos:"<<pos5<<" ";
 							}
 
 							if((count==1) && (mark==1))
@@ -161,7 +157,7 @@ void check()
 								pos3=std::stoi(num);
 								count=0;
 								num="";
-								cout<<"3pos:"<<pos3<<endl;
+								//cout<<"3pos:"<<pos3<<endl;
 							}
 
 							if(count>1)
@@ -196,6 +192,10 @@ void check()
 							else
 							{
 								cout<<"Same read aligned twice:"<<w<<endl;
+								int prnt1 = x.size();
+								int prnt2 = clipseq1.size();
+								int prnt3 = clipseq2.size();
+								cout<<prnt1<<endl<<prnt2<<endl<<prnt3<<endl;
 							}
 						}
 					}
@@ -233,7 +233,7 @@ void check()
 								pos5=std::stoi(num);
 								count=0;
 								num="";
-								cout<<"5pos:"<<pos5<<" ";
+								//cout<<"5pos:"<<pos5<<" ";
 							}
 
 							if((count==1) && (mark==1))
@@ -241,7 +241,7 @@ void check()
 								pos3=std::stoi(num);
 								count=0;
 								num="";
-								cout<<"3pos:"<<pos3<<endl;
+								//cout<<"3pos:"<<pos3<<endl;
 							}
 
 							if(count>1)
@@ -276,6 +276,11 @@ void check()
 							else
 							{
 								cout<<"Same read aligned twice:"<<w<<endl;
+								int prnt1 = x.size();
+								int prnt2 = clipseq1.size();
+								int prnt3 = clipseq2.size();
+								cout<<prnt1<<endl<<prnt2<<endl<<prnt3<<endl;
+
 							}
 
 						}
@@ -306,3 +311,4 @@ int main()
 
 	return 0;
 }
+
